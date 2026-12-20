@@ -1,0 +1,465 @@
+{
+  "design_rows": 5141,
+  "family_labels": 120,
+  "files": {
+    "LICENSE": {
+      "bytes": 133,
+      "sha256": "73186544362129c2604c2923d4791a4798ef8467ece3306d62ac9639a7661170"
+    },
+    "LICENSES/2amlogic--sky130-bandgap.LICENSE.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/2amlogic--sky130-comparator.LICENSE.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/2amlogic--sky130-sar-adc.LICENSE.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/analog-ml--circuitgenome.LICENSE.txt": {
+      "bytes": 1066,
+      "sha256": "7df4c1f6753da98f2faee2642f9d054bb5265040dcc88d57b2b04fa0589d27a3"
+    },
+    "LICENSES/anshsaxena7163--comparator-kickback-opt.LICENSE.txt": {
+      "bytes": 1068,
+      "sha256": "db851433073d0f59431614ff628b5f53acc9a9d738162a1d4c6ada1efb26fc36"
+    },
+    "LICENSES/chany05--sky130-sc-delta-sigma-modulator.LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "LICENSES/google--skywater-pdk-libs-sky130_fd_sc_hs.LICENSE.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/lhrodovalho--sky130_ldo.LICENSE.txt": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "LICENSES/manili--avsdadc_sky130.LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "LICENSES/mauro-hw--sky130-flash-adc-layout.LICENSE.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/mauro-hw--sky130-flash-adc-layout.NOTICE": {
+      "bytes": 408,
+      "sha256": "a5629e1b8d6d4d8f03715827c8462d811fc2d5f77514fdcf527c3872fda849a3"
+    },
+    "LICENSES/mtfir--sky130-ring-oscillator.LICENSE.txt": {
+      "bytes": 1083,
+      "sha256": "a8f0d1b58b07287bb9a5e0d68879710c63489cba4fd917f46edcd50a6f7691ee"
+    },
+    "LICENSES/nilaymastaadmi--analog-pmic-sky130.LICENSE.txt": {
+      "bytes": 1072,
+      "sha256": "85e24c601a4d744ac8d77f91a94436e0146f3648c91929ccb55b17a0840dab26"
+    },
+    "LICENSES/nilaymastaadmi--analog-pmic-sky130.NOTICE": {
+      "bytes": 611,
+      "sha256": "c1c391be85838ca4f416f184b08117ca25dcfdf8d5ca8350aa32179642e9cc4e"
+    },
+    "LICENSES/prathik28--sar-adc-4bit-gf180.LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "LICENSES/project-original.txt": {
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    "LICENSES/rajinthanr--pll-2.4ghz-sky130.LICENSE.txt": {
+      "bytes": 1078,
+      "sha256": "73d0ab94ec709bd4d4cd02232c81e31ed621d7982fcd3852ad20b6b84e9c93f6"
+    },
+    "LICENSES/rnunes2311--sar_adc_12bit.LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "LICENSES/sanskaarundale21--sar10-cdac-sky130.LICENSE.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/shriharinarayan--ttsky26d-sar-adc.LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "LICENSES/tituslux--tinytapeout_r2r_dac.LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "LICENSES/tomprus00--ttgf-flash-adc-3b.LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "LICENSES/victovats--chipalooza3-ldo-gf180.LICENSE.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "README.md": {
+      "bytes": 2085,
+      "sha256": "33d77915e19462b39f326b9139186878c5d1f79fcebee3553c004b6b1531bf4f"
+    },
+    "SOURCES.md": {
+      "bytes": 4969,
+      "sha256": "e2beca850fffd9380019e0cb5b6a02856c346b639fdeea0a836379ff4436cc46"
+    },
+    "data/train-000.jsonl.gz": {
+      "bytes": 998859,
+      "sha256": "f1aaf01e8d5d776f43d105c9cb461e930f58fbb9e22bec5d3fc8e1f422dd56da"
+    },
+    "data/train-001.jsonl.gz": {
+      "bytes": 1001228,
+      "sha256": "b1ad50b9a73bf253e0645c1e2adef9da9fd09c0c749c79a3ad30ebf14443e584"
+    },
+    "data/train-002.jsonl.gz": {
+      "bytes": 961145,
+      "sha256": "b586c4ee5b5042d87707ef512db3e39975896ad9ce220620f1b5c467e8f11ce8"
+    },
+    "data/train-003.jsonl.gz": {
+      "bytes": 968908,
+      "sha256": "61098a54762259642d08d7f976a481006fb64a1b7da73509f627ec8beef17396"
+    },
+    "data/train-004.jsonl.gz": {
+      "bytes": 1008113,
+      "sha256": "1e7501076526a4879c0677e6c3ccf16a30195acb197dbd1c804cd8bd30fc6497"
+    },
+    "data/train-005.jsonl.gz": {
+      "bytes": 978773,
+      "sha256": "8743205c0995fcc84f220e1795e49d638fa3adbc0d7c9de9c28a52205c198819"
+    },
+    "data/train-006.jsonl.gz": {
+      "bytes": 980157,
+      "sha256": "79a45ccf226a4cc2fb90bd8d46c85befca1a657d17ec01630664b37583309d6a"
+    },
+    "data/train-007.jsonl.gz": {
+      "bytes": 978513,
+      "sha256": "bfe5cd3a26ae3f8e59132aca32736c0a656d8df8888501189e61b9004e54e1c2"
+    },
+    "data/train-008.jsonl.gz": {
+      "bytes": 973273,
+      "sha256": "2bef01a5d059dce66d637e0fa9608fb3b95d7a035deb4e9eb43c467f62a956bb"
+    },
+    "data/train-009.jsonl.gz": {
+      "bytes": 995335,
+      "sha256": "e6a99b1aae2712fb59b02c80eb67642c0a45bdefb99a8917adcdb6cb69964afd"
+    },
+    "data/train-010.jsonl.gz": {
+      "bytes": 256842,
+      "sha256": "0a34c777a2a4193264d41740628fe31f03d757f3eb2c5a215e06976274cb0d97"
+    },
+    "verify.py": {
+      "bytes": 1589,
+      "sha256": "644b833eb2fd87f932939184842fd9590c884b39ab70264a7709203f9714e31f"
+    }
+  },
+  "license_counts": {
+    "Apache-2.0": 39,
+    "CC-BY-4.0": 10438,
+    "GPL-3.0": 2,
+    "MIT": 21
+  },
+  "ordered_id_sha256": "650d14ba616759c937559256ad162980621ed3240b07d3cf4a5ef4103ffd0d7e",
+  "record_fields": [
+    "id",
+    "family",
+    "parent_group",
+    "task_kind",
+    "prompt",
+    "target",
+    "ce_weight",
+    "source_id",
+    "license"
+  ],
+  "repair_rows": 5359,
+  "rows": 10500,
+  "schema": "analog-spice-sft.v1",
+  "shards": [
+    {
+      "file": "data/train-000.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-001.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-002.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-003.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-004.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-005.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-006.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-007.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-008.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-009.jsonl.gz",
+      "rows": 1000
+    },
+    {
+      "file": "data/train-010.jsonl.gz",
+      "rows": 500
+    }
+  ],
+  "sources": [
+    {
+      "id": "project-original",
+      "license": "CC-BY-4.0",
+      "license_file": "LICENSES/project-original.txt",
+      "rows": 10438
+    },
+    {
+      "id": "2amlogic--sky130-bandgap",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/2amlogic--sky130-bandgap.LICENSE.txt",
+      "license_url": "https://github.com/2AMLogic/sky130-bandgap/blob/ded9e112112bc2aa236859c6b92796ef1f49426f/LICENSE",
+      "notice_files": [],
+      "repo": "2AMLogic/sky130-bandgap",
+      "revision": "ded9e112112bc2aa236859c6b92796ef1f49426f",
+      "rows": 1,
+      "source_url": "https://github.com/2AMLogic/sky130-bandgap/tree/ded9e112112bc2aa236859c6b92796ef1f49426f"
+    },
+    {
+      "id": "2amlogic--sky130-comparator",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/2amlogic--sky130-comparator.LICENSE.txt",
+      "license_url": "https://github.com/2AMLogic/sky130-comparator/blob/39a59d023c72526aee801b6a5a3b82832cbd216f/LICENSE",
+      "notice_files": [],
+      "repo": "2AMLogic/sky130-comparator",
+      "revision": "39a59d023c72526aee801b6a5a3b82832cbd216f",
+      "rows": 1,
+      "source_url": "https://github.com/2AMLogic/sky130-comparator/tree/39a59d023c72526aee801b6a5a3b82832cbd216f"
+    },
+    {
+      "id": "2amlogic--sky130-sar-adc",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/2amlogic--sky130-sar-adc.LICENSE.txt",
+      "license_url": "https://github.com/2AMLogic/sky130-sar-adc/blob/a0e2af6f13986bd70094938001545e98ab961bb8/LICENSE",
+      "notice_files": [],
+      "repo": "2AMLogic/sky130-sar-adc",
+      "revision": "a0e2af6f13986bd70094938001545e98ab961bb8",
+      "rows": 2,
+      "source_url": "https://github.com/2AMLogic/sky130-sar-adc/tree/a0e2af6f13986bd70094938001545e98ab961bb8"
+    },
+    {
+      "id": "analog-ml--circuitgenome",
+      "license": "MIT",
+      "license_file": "LICENSES/analog-ml--circuitgenome.LICENSE.txt",
+      "license_url": "https://github.com/analog-ml/CircuitGenome/blob/d345760a6cf9bf41a1b57708b8428899b091362f/LICENSE",
+      "notice_files": [],
+      "repo": "analog-ml/CircuitGenome",
+      "revision": "d345760a6cf9bf41a1b57708b8428899b091362f",
+      "rows": 14,
+      "source_url": "https://github.com/analog-ml/CircuitGenome/tree/d345760a6cf9bf41a1b57708b8428899b091362f"
+    },
+    {
+      "id": "anshsaxena7163--comparator-kickback-opt",
+      "license": "MIT",
+      "license_file": "LICENSES/anshsaxena7163--comparator-kickback-opt.LICENSE.txt",
+      "license_url": "https://github.com/anshsaxena7163/comparator-kickback-opt/blob/3b99187c77800a3b07f2b7b8071b134a38d17fcc/LICENSE",
+      "notice_files": [],
+      "repo": "anshsaxena7163/comparator-kickback-opt",
+      "revision": "3b99187c77800a3b07f2b7b8071b134a38d17fcc",
+      "rows": 2,
+      "source_url": "https://github.com/anshsaxena7163/comparator-kickback-opt/tree/3b99187c77800a3b07f2b7b8071b134a38d17fcc"
+    },
+    {
+      "id": "chany05--sky130-sc-delta-sigma-modulator",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/chany05--sky130-sc-delta-sigma-modulator.LICENSE.txt",
+      "license_url": "https://github.com/chany05/sky130-sc-delta-sigma-modulator/blob/4be409407feeb91283b105ee4f89b3032f3a8d26/LICENSE",
+      "notice_files": [],
+      "repo": "chany05/sky130-sc-delta-sigma-modulator",
+      "revision": "4be409407feeb91283b105ee4f89b3032f3a8d26",
+      "rows": 2,
+      "source_url": "https://github.com/chany05/sky130-sc-delta-sigma-modulator/tree/4be409407feeb91283b105ee4f89b3032f3a8d26"
+    },
+    {
+      "id": "google--skywater-pdk-libs-sky130_fd_sc_hs",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/google--skywater-pdk-libs-sky130_fd_sc_hs.LICENSE.txt",
+      "license_url": "https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hs/blob/1d051f49bfe4e2fe9108d702a8bc2e9c081005a4/LICENSE",
+      "notice_files": [],
+      "repo": "google/skywater-pdk-libs-sky130_fd_sc_hs",
+      "revision": "1d051f49bfe4e2fe9108d702a8bc2e9c081005a4",
+      "rows": 1,
+      "source_url": "https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hs/tree/1d051f49bfe4e2fe9108d702a8bc2e9c081005a4"
+    },
+    {
+      "id": "lhrodovalho--sky130_ldo",
+      "license": "GPL-3.0",
+      "license_file": "LICENSES/lhrodovalho--sky130_ldo.LICENSE.txt",
+      "license_url": "https://github.com/lhrodovalho/sky130_ldo/blob/010dd7c60f6aca6a5356acf4894446692272c8d3/LICENSE",
+      "notice_files": [],
+      "repo": "lhrodovalho/sky130_ldo",
+      "revision": "010dd7c60f6aca6a5356acf4894446692272c8d3",
+      "rows": 2,
+      "source_url": "https://github.com/lhrodovalho/sky130_ldo/tree/010dd7c60f6aca6a5356acf4894446692272c8d3"
+    },
+    {
+      "id": "manili--avsdadc_sky130",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/manili--avsdadc_sky130.LICENSE.txt",
+      "license_url": "https://github.com/manili/AVSDADC_Sky130/blob/97dfc858e083c056d7b3e892d8bf5f24d4faed0a/LICENSE",
+      "notice_files": [],
+      "repo": "manili/AVSDADC_Sky130",
+      "revision": "97dfc858e083c056d7b3e892d8bf5f24d4faed0a",
+      "rows": 2,
+      "source_url": "https://github.com/manili/AVSDADC_Sky130/tree/97dfc858e083c056d7b3e892d8bf5f24d4faed0a"
+    },
+    {
+      "id": "mauro-hw--sky130-flash-adc-layout",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/mauro-hw--sky130-flash-adc-layout.LICENSE.txt",
+      "license_url": "https://github.com/mauro-hw/sky130-flash-adc-layout/blob/aa9529c0cc537df46ba5c9d990f281fe421377bf/LICENSE",
+      "notice_files": [
+        "LICENSES/mauro-hw--sky130-flash-adc-layout.NOTICE"
+      ],
+      "repo": "mauro-hw/sky130-flash-adc-layout",
+      "revision": "aa9529c0cc537df46ba5c9d990f281fe421377bf",
+      "rows": 14,
+      "source_url": "https://github.com/mauro-hw/sky130-flash-adc-layout/tree/aa9529c0cc537df46ba5c9d990f281fe421377bf"
+    },
+    {
+      "id": "mtfir--sky130-ring-oscillator",
+      "license": "MIT",
+      "license_file": "LICENSES/mtfir--sky130-ring-oscillator.LICENSE.txt",
+      "license_url": "https://github.com/mtfir/sky130-ring-oscillator/blob/526506440bd296740aa8b9a5d3661b9bb4d7f144/LICENSE",
+      "notice_files": [],
+      "repo": "mtfir/sky130-ring-oscillator",
+      "revision": "526506440bd296740aa8b9a5d3661b9bb4d7f144",
+      "rows": 1,
+      "source_url": "https://github.com/mtfir/sky130-ring-oscillator/tree/526506440bd296740aa8b9a5d3661b9bb4d7f144"
+    },
+    {
+      "id": "nilaymastaadmi--analog-pmic-sky130",
+      "license": "MIT",
+      "license_file": "LICENSES/nilaymastaadmi--analog-pmic-sky130.LICENSE.txt",
+      "license_url": "https://github.com/nilaymastaadmi/analog-pmic-sky130/blob/66a09ae0039bb3f2965a46426b9e657cf9294f5e/LICENSE",
+      "notice_files": [
+        "LICENSES/nilaymastaadmi--analog-pmic-sky130.NOTICE"
+      ],
+      "repo": "nilaymastaadmi/analog-pmic-sky130",
+      "revision": "66a09ae0039bb3f2965a46426b9e657cf9294f5e",
+      "rows": 3,
+      "source_url": "https://github.com/nilaymastaadmi/analog-pmic-sky130/tree/66a09ae0039bb3f2965a46426b9e657cf9294f5e"
+    },
+    {
+      "id": "prathik28--sar-adc-4bit-gf180",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/prathik28--sar-adc-4bit-gf180.LICENSE.txt",
+      "license_url": "https://github.com/Prathik28/sar-adc-4bit-gf180/blob/b121fd44e4c92e9595144bb6901f6529cc488164/LICENSE",
+      "notice_files": [],
+      "repo": "Prathik28/sar-adc-4bit-gf180",
+      "revision": "b121fd44e4c92e9595144bb6901f6529cc488164",
+      "rows": 2,
+      "source_url": "https://github.com/Prathik28/sar-adc-4bit-gf180/tree/b121fd44e4c92e9595144bb6901f6529cc488164"
+    },
+    {
+      "id": "rajinthanr--pll-2.4ghz-sky130",
+      "license": "MIT",
+      "license_file": "LICENSES/rajinthanr--pll-2.4ghz-sky130.LICENSE.txt",
+      "license_url": "https://github.com/rajinthanr/pll-2.4ghz-sky130/blob/84222e41ef65f5da3a80b0c7190d38bef12ff40c/LICENSE",
+      "notice_files": [],
+      "repo": "rajinthanr/pll-2.4ghz-sky130",
+      "revision": "84222e41ef65f5da3a80b0c7190d38bef12ff40c",
+      "rows": 1,
+      "source_url": "https://github.com/rajinthanr/pll-2.4ghz-sky130/tree/84222e41ef65f5da3a80b0c7190d38bef12ff40c"
+    },
+    {
+      "id": "rnunes2311--sar_adc_12bit",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/rnunes2311--sar_adc_12bit.LICENSE.txt",
+      "license_url": "https://github.com/rnunes2311/SAR_ADC_12bit/blob/e830a7501b718e00acdbaa7f620a72dc49c078cd/LICENSE",
+      "notice_files": [],
+      "repo": "rnunes2311/SAR_ADC_12bit",
+      "revision": "e830a7501b718e00acdbaa7f620a72dc49c078cd",
+      "rows": 2,
+      "source_url": "https://github.com/rnunes2311/SAR_ADC_12bit/tree/e830a7501b718e00acdbaa7f620a72dc49c078cd"
+    },
+    {
+      "id": "sanskaarundale21--sar10-cdac-sky130",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/sanskaarundale21--sar10-cdac-sky130.LICENSE.txt",
+      "license_url": "https://github.com/SanskaarUndale21/sar10-cdac-sky130/blob/88f57ad010ea1d8a1f4e9dab260b0e2f4c73910d/LICENSE",
+      "notice_files": [],
+      "repo": "SanskaarUndale21/sar10-cdac-sky130",
+      "revision": "88f57ad010ea1d8a1f4e9dab260b0e2f4c73910d",
+      "rows": 4,
+      "source_url": "https://github.com/SanskaarUndale21/sar10-cdac-sky130/tree/88f57ad010ea1d8a1f4e9dab260b0e2f4c73910d"
+    },
+    {
+      "id": "shriharinarayan--ttsky26d-sar-adc",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/shriharinarayan--ttsky26d-sar-adc.LICENSE.txt",
+      "license_url": "https://github.com/shriharinarayan/ttsky26d-sar-adc/blob/0a625ac1a0410eb2ebd2da3ed4a06bc676f0efcf/LICENSE",
+      "notice_files": [],
+      "repo": "shriharinarayan/ttsky26d-sar-adc",
+      "revision": "0a625ac1a0410eb2ebd2da3ed4a06bc676f0efcf",
+      "rows": 2,
+      "source_url": "https://github.com/shriharinarayan/ttsky26d-sar-adc/tree/0a625ac1a0410eb2ebd2da3ed4a06bc676f0efcf"
+    },
+    {
+      "id": "tituslux--tinytapeout_r2r_dac",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/tituslux--tinytapeout_r2r_dac.LICENSE.txt",
+      "license_url": "https://github.com/TitusLux/TinyTapeout_R2R_DAC/blob/bfc41db212f0296d03e00f2eaccf4e55c5c8e3b4/LICENSE",
+      "notice_files": [],
+      "repo": "TitusLux/TinyTapeout_R2R_DAC",
+      "revision": "bfc41db212f0296d03e00f2eaccf4e55c5c8e3b4",
+      "rows": 2,
+      "source_url": "https://github.com/TitusLux/TinyTapeout_R2R_DAC/tree/bfc41db212f0296d03e00f2eaccf4e55c5c8e3b4"
+    },
+    {
+      "id": "tomprus00--ttgf-flash-adc-3b",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/tomprus00--ttgf-flash-adc-3b.LICENSE.txt",
+      "license_url": "https://github.com/Tomprus00/ttgf-flash-adc-3b/blob/5163160e48d936fb807470ecb18becd1f7615f2d/LICENSE",
+      "notice_files": [],
+      "repo": "Tomprus00/ttgf-flash-adc-3b",
+      "revision": "5163160e48d936fb807470ecb18becd1f7615f2d",
+      "rows": 2,
+      "source_url": "https://github.com/Tomprus00/ttgf-flash-adc-3b/tree/5163160e48d936fb807470ecb18becd1f7615f2d"
+    },
+    {
+      "id": "victovats--chipalooza3-ldo-gf180",
+      "license": "Apache-2.0",
+      "license_file": "LICENSES/victovats--chipalooza3-ldo-gf180.LICENSE.txt",
+      "license_url": "https://github.com/victovats/chipalooza3-ldo-gf180/blob/ace0eacdbc9f9623d7483a6deb746e0b0ce40acc/LICENSE",
+      "notice_files": [],
+      "repo": "victovats/chipalooza3-ldo-gf180",
+      "revision": "ace0eacdbc9f9623d7483a6deb746e0b0ce40acc",
+      "rows": 2,
+      "source_url": "https://github.com/victovats/chipalooza3-ldo-gf180/tree/ace0eacdbc9f9623d7483a6deb746e0b0ce40acc"
+    }
+  ],
+  "split": "train",
+  "task_counts": {
+    "direct": 5060,
+    "direct_design": 81,
+    "measured_revision": 341,
+    "revision": 5018
+  },
+  "version": "1.0.0"
+}
